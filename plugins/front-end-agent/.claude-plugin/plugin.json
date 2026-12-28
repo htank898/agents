@@ -1,0 +1,10 @@
+{
+  "name": "front-end-agent",
+  "version": "0.1.0",
+  "description": "Front end agent: shows you the options for each part of a page, builds the one you pick, then checks it in a browser",
+  "license": "MIT",
+  "author": {
+    "name": "Harrison"
+  },
+  "keywords": ["agent", "front end", "design", "components"]
+}

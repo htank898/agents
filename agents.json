@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "marketplace": "tankersley-agents",
+  "agents": [
+    {
+      "id": "research",
+      "name": "Research",
+      "purpose": "Maps your documents, then writes only in verified direct quotes from sources you accept.",
+      "plugin": "research-agent",
+      "agent": "research-agent:research",
+      "path": "plugins/research-agent",
+      "plugins": [
+        { "name": "citation-guard", "marketplace": "context-engineering-tools", "repo": "htank898/context-engineering-tools" },
+        { "name": "recursive-research", "marketplace": "context-engineering-tools", "repo": "htank898/context-engineering-tools" }
+      ],
+      "needs": ["python3 3.9 or later", "uv", "a library/ folder of accepted sources in the project"]
+    },
+    {
+      "id": "front-end",
+      "name": "Front end",
+      "purpose": "Shows you the options for each part of a page, builds the one you pick, then checks it in a browser.",
+      "plugin": "front-end-agent",
+      "agent": "front-end-agent:front-end",
+      "path": "plugins/front-end-agent",
+      "plugins": [],
+      "needs": ["node 18 or later"]
+    }
+  ]
+}

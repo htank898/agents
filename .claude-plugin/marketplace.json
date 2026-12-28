@@ -1,0 +1,20 @@
+{
+  "name": "tankersley-agents",
+  "description": "Agents for one kind of work each. Installing one also installs the plugins it relies on.",
+  "owner": {
+    "name": "Harrison"
+  },
+  "allowCrossMarketplaceDependenciesOn": ["context-engineering-tools"],
+  "plugins": [
+    {
+      "name": "research-agent",
+      "source": "./plugins/research-agent",
+      "description": "Research agent: maps your documents, then writes only in verified direct quotes from sources you accept"
+    },
+    {
+      "name": "front-end-agent",
+      "source": "./plugins/front-end-agent",
+      "description": "Front end agent: shows you the options for each part of a page, builds the one you pick, then checks it in a browser"
+    }
+  ]
+}
