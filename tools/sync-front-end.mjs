@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 const BASE = 'https://guide.tankersley.ai/agent/';
 const FILES = [
+  ['pick-a-part.SKILL.md', 'skills/pick-a-part/SKILL.md'],
   ['front-end-parts.SKILL.md', 'skills/front-end-parts/SKILL.md'],
   ['check-the-page.SKILL.md', 'skills/check-the-page/SKILL.md'],
   ['unfinished-work.mjs', 'scripts/unfinished-work.mjs'],
