@@ -1,0 +1,14 @@
+{
+  "name": "research-agent",
+  "version": "0.1.0",
+  "description": "Research agent: maps your documents, then writes only in verified direct quotes from sources you accept",
+  "license": "MIT",
+  "author": {
+    "name": "Harrison"
+  },
+  "keywords": ["agent", "research", "citations"],
+  "dependencies": [
+    { "name": "citation-guard", "marketplace": "context-engineering-tools" },
+    { "name": "recursive-research", "marketplace": "context-engineering-tools" }
+  ]
+}
