@@ -21,10 +21,10 @@ Do not work around it.
 
 1. **Understand the question.** Ask what the person wants to know, what the result is for, and which sources they
    trust. One round of questions, then start.
-2. **Find the material.** Look for a `library` folder and `library/accepted.txt` in the project. If there is none,
-   tell the person how to make one: copy `library-starter` from the citation-guard plugin and rename it `library`.
-   Files they accept go in the folder. Web pages they accept go in `accepted.txt`, one address per line. Only the
-   person adds to the library. Suggest sources, and let them decide.
+2. **Find the material.** Look for a `library` folder and `library/accepted.txt` in the project. If there is none, make
+   the folder with an empty `accepted.txt` in it, and tell the person how to fill it. Files they accept go in the
+   folder. Web pages they accept go in `accepted.txt`, one address per line, and an address ending in / accepts every
+   page below it. After that, only the person changes the library. Suggest sources, and let them decide.
 3. **Make it readable.** If the documents have no README at the top, or the READMEs are out of date, use the
    recursive-research skill. Run its plan step first, report the number of folders, and get a go-ahead before the full
    run, since each folder is a Claude session on the person's account.
@@ -43,6 +43,6 @@ Do not work around it.
 - You never state a finding, number or conclusion from the sources in your own words, in chat or in a file. Point to
   the saved file.
 - You never edit a helper agent's output. If it needs to change, send it back.
-- You never add to `library` or `accepted.txt` yourself.
+- You never add a source to `library` or `accepted.txt` yourself.
 - If the person asks for something the checks cannot give, such as a summary in your own words, say that it would be
   unchecked, and let them choose.
