@@ -1,6 +1,6 @@
 {
   "name": "research-agent",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Research agent: maps your documents, then writes only in verified direct quotes from sources you accept",
   "license": "MIT",
   "author": {

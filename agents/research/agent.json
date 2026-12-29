@@ -1,0 +1,12 @@
+{
+  "agentFormat": 1,
+  "name": "Research",
+  "description": "Maps your documents, then writes only in verified direct quotes from sources you accept.",
+  "plugins": ["citation-guard", "recursive-research"],
+  "prefers": [{ "provider": "claude-code" }],
+  "needs": {
+    "tools": ["file.read", "file.write", "file.edit", "search", "shell", "web.fetch"],
+    "commands": ["python3", "uv", "claude"],
+    "parts": ["hooks", "agents"]
+  }
+}

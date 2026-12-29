@@ -1,0 +1,10 @@
+{
+  "agentFormat": 1,
+  "name": "Front end",
+  "description": "Shows you the options for each part of a page, builds the one you pick, then checks it in a browser.",
+  "plugins": ["front-end-agent"],
+  "needs": {
+    "tools": ["file.read", "file.write", "file.edit", "shell"],
+    "commands": ["node"]
+  }
+}
