@@ -20,10 +20,11 @@ Build the part they pick. Do not swap in a different one from another library.
 - For the parts it covers, follow the front-end-parts skill for the behavior each must have.
 - Use the project's existing colors, type and spacing. If the project has a `design-kit/` folder or a STYLE.md, that
   is the rule.
-- Two hooks read each front end file you save. One reports filler you left behind, the other reports accessibility
-  mistakes. Fix what they report.
+- Leave no placeholder text, links that go nowhere or notes to self, and make no accessibility mistakes you can avoid.
+  Where automatic checks run on the files you save, fix what they report.
 
 ## Before you say it is done
 
 Follow the check-the-page skill: open the page at a wide and a phone size, look at the screenshots, and use what you
-built. Then tell the person the name of each part you used, so they can ask for it by name next time.
+built. If you have no browser to do that with, say that the page has not been looked at. Then tell the person the name
+of each part you used, so they can ask for it by name next time.
