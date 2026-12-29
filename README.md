@@ -24,15 +24,25 @@ Installing `research-agent` also installs `citation-guard` and `recursive-resear
 
     claude -p --agent research-agent:research "your request"
 
-`node tools/check.mjs` fails if agents.json, the marketplace file and the plugins disagree.
+`node tools/check.mjs` fails if agents.json, the marketplace file, the plugins and the `agents/` folders disagree.
+
+## Import an agent into another app
+
+Each folder in `agents/` describes one agent without tying it to Claude Code:
+
+- `agent.json` has its name, what to pick it for, the plugins it uses and what it needs to run.
+- `instructions.md` is what the agent is told.
+
+The plugins it names are folders in `plugins/` here, or in the repository that agents.json gives for them. Automatic checks (hooks) and helper agents run in Claude Code only, and the research agent depends on both, so `needs.parts` in its `agent.json` says so. This form is new and may still change.
 
 ## How an agent is put together
 
-- `plugins/<name>/agents/<agent>.md` is the agent: what it does and how it works.
+- `agents/<id>/instructions.md` is the agent's text: what it does and how it works. Edit it here only.
+- `plugins/<name>/agents/<agent>.md` is the Claude Code version. `node tools/build-agents.mjs` writes its text from the instructions. The settings at the top of the file are its own.
 - `plugins/<name>/.claude-plugin/plugin.json` lists the plugins it relies on under `dependencies`, each with the marketplace it comes from.
 - `.claude-plugin/marketplace.json` lists the agents, and names the other marketplaces their tools may come from under `allowCrossMarketplaceDependenciesOn`.
 
-To add an agent, add those three things and an entry in agents.json, then run the check.
+To add an agent, add those files and an entry in agents.json, then run `node tools/build-agents.mjs` and `node tools/check.mjs`.
 
 The front end agent's skills and hooks are written and kept in the gallery. `node tools/sync-front-end.mjs` refreshes the copies here, and `--check` says whether they are out of date. Do not edit them here.
 
