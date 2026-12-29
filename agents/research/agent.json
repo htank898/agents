@@ -5,7 +5,7 @@
   "plugins": ["citation-guard", "recursive-research"],
   "prefers": [{ "provider": "claude-code" }],
   "needs": {
-    "tools": ["file.read", "file.write", "file.edit", "search", "shell", "web.fetch"],
+    "tools": ["file.read", "file.write", "shell", "web.fetch", "subagent"],
     "commands": ["python3", "uv", "claude"],
     "parts": ["hooks", "agents"]
   }
