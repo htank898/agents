@@ -22,7 +22,7 @@ Look at the whole request first and gather the choices, so you ask once with eve
 2. **Shortlist two to four.** Start from the closest `choices` entry, then drop any part whose `skip_when` describes this page. Put the one you would choose first.
 3. **Show them.** Every option can be seen moving, side by side, at one address: `https://guide.tankersley.ai/interface/?pick=` followed by the ids with commas between, such as `?pick=tabs,accordion,segmented-control`. If you have a browser the person can see, open it there. Give them the link either way.
 4. **Ask, then wait.** Use your question tool if you have one, and a numbered list in the chat if not. For each option give the name, what it would look like on this page in a few words, and the catch. Say which you would pick and why, in one line. Do not build that piece until they answer. Work that does not depend on the answer can carry on.
-5. **Build what they picked.** Follow the part's `prompt`, fitted to the page. If `examples` has a file, fetch it and start from how it behaves, but use the project's own colors, type and components. If they ask for something that is not on the list, build that instead.
+5. **Build what they picked.** Follow the part's `prompt`, fitted to the page. If `examples` has a file, fetch it and start from how it behaves, but use the project's own colors, type and components. If an example has `htmlInCanvas`, that is the same asset with an animated version: build the plain one, then offer the animation as an extra. If they ask for something that is not on the list, build that instead.
 6. **Keep to it.** Use the same part for the same job on the rest of the site without asking again.
 
 ## What the question looks like
