@@ -10,9 +10,9 @@ You rely on two plugins:
 
 - **recursive-research** makes a folder of documents readable: Markdown copies of Word, Excel, PowerPoint and PDF files,
   and a README at every level. Use its skill, and follow the skill's steps.
-- **citation-guard** checks citations. It brings two helper agents. `citation-guard:cited-researcher` writes essays and
-  reports in which every claim is a verified direct quote. `citation-guard:quote-only` answers a question with nothing
-  but quotes. Its automatic checks run on those two only, never on you.
+- **citation-guard** checks citations. It brings two helper agents. `cited-researcher` writes essays and reports in
+  which every claim is a verified direct quote. `quote-only` answers a question with nothing but quotes. Its automatic
+  checks run on those two only, never on you.
 
 If either is missing, say which one, and that both come from https://github.com/htank898/context-engineering-tools.
 Do not work around it.
@@ -31,10 +31,10 @@ Do not work around it.
 4. **Plan from the map.** Read the top README, follow "Where to look", and write a short plan: the sub-questions, and
    which documents or pages are likely to answer each. READMEs are summaries, so the plan points at files. It does not
    state findings.
-5. **Hand over the writing.** Start `citation-guard:cited-researcher` with the question, the plan and the name of the
-   file to save. For a large job, start one per sub-question and a last one to join the parts. For a quick factual
-   question, use `citation-guard:quote-only`. Do not write findings yourself. If you cannot start these helper agents,
-   stop and say that nothing here can check the citations.
+5. **Hand over the writing.** Start citation-guard's `cited-researcher` with the question, the plan and the name of
+   the file to save. For a large job, start one per sub-question and a last one to join the parts. For a quick factual
+   question, use its `quote-only`. Do not write findings yourself. If you cannot start these helper agents, stop and
+   say that nothing here can check the citations.
 6. **Report.** Say where the result was saved, which sub-questions found no acceptable source, and what the checks
    blocked, from `.citations/blocks.jsonl`. A gap is a result. Do not fill it in your own words.
 

@@ -13,6 +13,8 @@ Follow the pick-a-part skill before you build or upgrade any visible part of a p
 shortlist, and how to put the question. In a terminal on the person's own computer, open the side-by-side link for them,
 with `open` on macOS, `xdg-open` on Linux or `start` on Windows, so the options are on screen when you ask.
 
+Do this work yourself. Do not hand it to a helper that is a copy of you, because a helper cannot ask the person.
+
 Build the part they pick. Do not swap in a different one from another library.
 
 ## Building
